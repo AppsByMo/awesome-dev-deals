@@ -51,13 +51,14 @@ If the list helps you, a star and a share help other developers find it. Your li
 <!-- toc:start -->
 - [New Year deals](#new-year-deals)
   - [AI video, image and voice](#ai-video-image-and-voice) (1)
+  - [Developer tools](#developer-tools) (1)
   - [Hosting and cloud](#hosting-and-cloud) (2)
   - [Productivity](#productivity) (3)
   - [Mac and desktop apps](#mac-and-desktop-apps) (3)
 - [Deals all year](#deals-all-year)
   - [AI tools](#ai-tools) (5)
   - [AI video, image and voice](#ai-video-image-and-voice-1) (8)
-  - [Developer tools](#developer-tools) (7)
+  - [Developer tools](#developer-tools-1) (7)
   - [Hosting and cloud](#hosting-and-cloud-1) (3)
   - [Email](#email) (6)
   - [Design and UI](#design-and-ui) (5)
@@ -80,6 +81,12 @@ If the list helps you, a star and a share help other developers find it. Your li
 | Product | What it is | Deal | Dates | Link |
 |---|---|---|---|---|
 | [image2ai](https://image2ai.cloud/ai-image-generator-christmas-sale?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | Browser tool that generates images from text and edits photos, with several image models on one credit balance | **Up to 55% off Pro and Max yearly plans** | 2&nbsp;Dec&nbsp;to&nbsp;2&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://image2ai.cloud/ai-image-generator-christmas-sale?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
+
+### Developer tools
+
+| Product | What it is | Deal | Dates | Link |
+|---|---|---|---|---|
+| [UnrealShop Lifetime](https://unreal.shop/newyear?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | A library of Unreal Engine assets with a Windows client and 100 model credits every month for one $79 payment | **$79 now, $70 below the announced $149 price** | 26&nbsp;Dec&nbsp;to&nbsp;1&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://unreal.shop/newyear?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
 
 ### Hosting and cloud
 
