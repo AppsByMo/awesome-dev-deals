@@ -73,6 +73,10 @@
   {
    "id": "security",
    "name": "Security"
+  },
+  {
+   "id": "other",
+   "name": "Other"
   }
  ],
  "deals": [
@@ -964,6 +968,21 @@
    "added": "2026-12-04",
    "image": "https://www.taskade.com/static_images/taskade-genesis-mascot-2026.png",
    "logo": "https://www.taskade.com/static_images/taskade-mascot-2026-180.png"
+  },
+  {
+   "id": "themeatelier-all-7-wordpress-plugins",
+   "name": "ThemeAtelier (all 7 WordPress plugins)",
+   "url": "https://themeatelier.net/deals/",
+   "section": "new-year",
+   "category": "other",
+   "discount": "Up to 70% off plugins, all 7 in a bundle up to 60% off",
+   "code": "",
+   "starts": "2026-12-20",
+   "ends": "2027-01-15",
+   "description": "Seven WordPress plugins: dark mode, WhatsApp and Messenger chat, video greetings, event showcases and domain sales pages",
+   "added": "2026-12-27",
+   "image": "https://themeatelier.net/wp-content/uploads/2026/11/themeatelier-black-friday-deals-1200x630-1.jpg",
+   "logo": "https://themeatelier.net/wp-content/uploads/2023/07/favicon-300x300.png"
   },
   {
    "id": "turbostarter",
