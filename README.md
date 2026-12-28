@@ -50,6 +50,7 @@ If the list helps you, a star and a share help other developers find it. Your li
 
 <!-- toc:start -->
 - [New Year deals](#new-year-deals)
+  - [AI tools](#ai-tools) (1)
   - [AI video, image and voice](#ai-video-image-and-voice) (1)
   - [Developer tools](#developer-tools) (1)
   - [Hosting and cloud](#hosting-and-cloud) (2)
@@ -57,7 +58,7 @@ If the list helps you, a star and a share help other developers find it. Your li
   - [Mac and desktop apps](#mac-and-desktop-apps) (3)
   - [Other](#other) (1)
 - [Deals all year](#deals-all-year)
-  - [AI tools](#ai-tools) (5)
+  - [AI tools](#ai-tools-1) (5)
   - [AI video, image and voice](#ai-video-image-and-voice-1) (8)
   - [Developer tools](#developer-tools-1) (7)
   - [Hosting and cloud](#hosting-and-cloud-1) (3)
@@ -76,6 +77,12 @@ If the list helps you, a star and a share help other developers find it. Your li
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/meSingh/awesome-dev-deals/main/assets/divider-new-year-dark.png"><img src="https://raw.githubusercontent.com/meSingh/awesome-dev-deals/main/assets/divider-new-year-light.png" alt="" width="100%"></picture>
 
 ## New Year deals
+
+### AI tools
+
+| Product | What it is | Deal | Dates | Link |
+|---|---|---|---|---|
+| [Outlier](https://outlier.host/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | Runs open AI models on your own Mac or Windows PC, with chat and a coding agent. Paid once, no subscription | **27% off the lifetime licence, $28.47 instead of $39** with code `NEWYEAR27` | 28&nbsp;Dec&nbsp;to&nbsp;31&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://outlier.host/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
 
 ### AI video, image and voice
 

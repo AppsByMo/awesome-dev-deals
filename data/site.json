@@ -669,6 +669,20 @@
    "added": "2026-11-26"
   },
   {
+   "id": "outlier",
+   "name": "Outlier",
+   "url": "https://outlier.host/pricing/",
+   "section": "new-year",
+   "category": "ai",
+   "discount": "27% off the lifetime licence, $28.47 instead of $39",
+   "code": "NEWYEAR27",
+   "starts": "2026-12-28",
+   "ends": "2027-01-31",
+   "description": "Runs open AI models on your own Mac or Windows PC, with chat and a coding agent. Paid once, no subscription",
+   "added": "2026-12-28",
+   "logo": "https://outlier.host/apple-touch-icon.png"
+  },
+  {
    "id": "parallels-desktop",
    "name": "Parallels Desktop",
    "url": "https://www.parallels.com/products/desktop/buy/",

@@ -6,7 +6,10 @@ discount: 27% off the lifetime licence, $28.47 instead of $39
 code: NEWYEAR27
 starts: 2026-12-28
 ends: 2027-01-31
-description: Runs open AI models on your own Mac or Windows PC, with chat and a coding agent. Paid once, no subscription.
+description: Runs open AI models on your own Mac or Windows PC, with chat and a coding agent. Paid once, no subscription
 image:
-logo:
-relation: I built it
+logo: https://outlier.host/apple-touch-icon.png
+relation: I built it or work on it
+added: 2026-12-28
+submitter: mattkerr09
+source: #32
