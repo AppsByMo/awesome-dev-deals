@@ -54,6 +54,7 @@ If the list helps you, a star and a share help other developers find it. Your li
   - [AI video, image and voice](#ai-video-image-and-voice) (1)
   - [Developer tools](#developer-tools) (1)
   - [Hosting and cloud](#hosting-and-cloud) (2)
+  - [SEO and marketing](#seo-and-marketing) (1)
   - [Productivity](#productivity) (3)
   - [Mac and desktop apps](#mac-and-desktop-apps) (3)
   - [Other](#other) (1)
@@ -65,7 +66,7 @@ If the list helps you, a star and a share help other developers find it. Your li
   - [Email](#email) (6)
   - [Design and UI](#design-and-ui) (5)
   - [Starter kits](#starter-kits) (4)
-  - [SEO and marketing](#seo-and-marketing) (3)
+  - [SEO and marketing](#seo-and-marketing-1) (3)
   - [Courses and books](#courses-and-books) (5)
   - [Productivity](#productivity-1) (4)
   - [Mac and desktop apps](#mac-and-desktop-apps-1) (6)
@@ -102,6 +103,12 @@ If the list helps you, a star and a share help other developers find it. Your li
 |---|---|---|---|---|
 | [APEX HostMate](https://apexhostmate.com/deals/year-end-sale?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | Oracle APEX hosting with instant setup, free SSL and daily backups; the discount is applied automatically | **Up to 50% off the first term of Oracle APEX hosting** | 7&nbsp;Dec&nbsp;to&nbsp;31&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://apexhostmate.com/deals/year-end-sale?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
 | [Hostiger](https://hostiger.com/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | NVMe VPS, VDS, dedicated servers and web hosting across dozens of locations, with 24/7 support | **Up to 40% off VPS, VDS and hosting** | 7&nbsp;Dec&nbsp;to&nbsp;31&nbsp;Dec | [Get&nbsp;the&nbsp;deal](https://hostiger.com/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
+
+### SEO and marketing
+
+| Product | What it is | Deal | Dates | Link |
+|---|---|---|---|---|
+| [Check Engine](https://checkengineseo.com/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | SEO audit app for Mac and Windows that runs on your own computer. The full fix plan is paid once | **27% off the lifetime licence, $28.47 instead of $39** with code `NEWYEAR27` | 28&nbsp;Dec&nbsp;to&nbsp;31&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://checkengineseo.com/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
 
 ### Productivity
 

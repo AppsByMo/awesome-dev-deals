@@ -6,7 +6,10 @@ discount: 27% off the lifetime licence, $28.47 instead of $39
 code: NEWYEAR27
 starts: 2026-12-28
 ends: 2027-01-31
-description: SEO audit app for Mac and Windows that runs on your own computer. The full fix plan is paid once.
-image:
-logo:
-relation: I built it
+description: SEO audit app for Mac and Windows that runs on your own computer. The full fix plan is paid once
+image: https://checkengineseo.com/og.png?v=20261108-win
+logo: https://checkengineseo.com/apple-touch-icon.png
+relation: I built it or work on it
+added: 2026-12-28
+submitter: mattkerr09
+source: #33
