@@ -56,7 +56,7 @@ If the list helps you, a star and a share help other developers find it. Your li
   - [Hosting and cloud](#hosting-and-cloud) (2)
   - [SEO and marketing](#seo-and-marketing) (1)
   - [Productivity](#productivity) (3)
-  - [Mac and desktop apps](#mac-and-desktop-apps) (3)
+  - [Mac and desktop apps](#mac-and-desktop-apps) (4)
   - [Other](#other) (1)
 - [Deals all year](#deals-all-year)
   - [AI tools](#ai-tools-1) (5)
@@ -122,6 +122,7 @@ If the list helps you, a star and a share help other developers find it. Your li
 
 | Product | What it is | Deal | Dates | Link |
 |---|---|---|---|---|
+| [Glowbridge](https://glowbridge.app/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | Remote desktop for your own Macs and PCs. Free on the same network; Premium reaches them from anywhere | **15% off the first year of Premium, $21.24 instead of $24.99** with code `NEWYEAR2027` | 28&nbsp;Dec&nbsp;to&nbsp;15&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://glowbridge.app/pricing?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
 | [Linger](https://withlinger.com/new-year/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | Local-first native Mac app for collecting design references, color palettes, visual recall, and spatial moodboards with zero desktop telemetry | **20% off Lifetime ($63) & Personal ($31), no code needed** | 16&nbsp;Dec&nbsp;to&nbsp;15&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://withlinger.com/new-year/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
 | [MDash](https://apps.apple.com/app/apple-store/id6792581826?pt=129192922&ct=devexpress&mt=8&utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | Turn Markdown into clean, print-ready PDFs, with no LaTeX and no setup | **50% off the one-time unlock, no code needed** | 21&nbsp;Dec&nbsp;to&nbsp;10&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://apps.apple.com/app/apple-store/id6792581826?pt=129192922&ct=devexpress&mt=8&utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
 | [OneShot](https://hioneshot.app/en?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | A native Mac app for screenshots, screen recording, photo and video editing, and media management, with AI assistant integration via MCP | **50% off Pro Lifetime** | 22&nbsp;Dec&nbsp;to&nbsp;4&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://hioneshot.app/en?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |

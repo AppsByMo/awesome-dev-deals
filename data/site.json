@@ -330,6 +330,20 @@
    "noutm": true
   },
   {
+   "id": "glowbridge",
+   "name": "Glowbridge",
+   "url": "https://glowbridge.app/pricing",
+   "section": "new-year",
+   "category": "desktop",
+   "discount": "15% off the first year of Premium, $21.24 instead of $24.99",
+   "code": "NEWYEAR2027",
+   "starts": "2026-12-28",
+   "ends": "2027-01-15",
+   "description": "Remote desktop for your own Macs and PCs. Free on the same network; Premium reaches them from anywhere",
+   "added": "2026-12-29",
+   "image": "https://glowbridge.app/share.png"
+  },
+  {
    "id": "hol-guard",
    "name": "HOL Guard",
    "url": "https://hol.org/guard",
