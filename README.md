@@ -54,7 +54,7 @@ If the list helps you, a star and a share help other developers find it. Your li
   - [AI video, image and voice](#ai-video-image-and-voice) (1)
   - [Developer tools](#developer-tools) (1)
   - [Hosting and cloud](#hosting-and-cloud) (2)
-  - [SEO and marketing](#seo-and-marketing) (2)
+  - [SEO and marketing](#seo-and-marketing) (3)
   - [Productivity](#productivity) (3)
   - [Mac and desktop apps](#mac-and-desktop-apps) (4)
   - [Other](#other) (1)
@@ -109,6 +109,7 @@ If the list helps you, a star and a share help other developers find it. Your li
 | Product | What it is | Deal | Dates | Link |
 |---|---|---|---|---|
 | [Check Engine](https://checkengineseo.com/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | SEO audit app for Mac and Windows that runs on your own computer. The full fix plan is paid once | **27% off the lifetime licence, $28.47 instead of $39** with code `NEWYEAR27` | 28&nbsp;Dec&nbsp;to&nbsp;31&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://checkengineseo.com/pricing/?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
+| [Onbiom Plus](https://gist.github.com/vlobachev/ab42e27b9510da0b558e997b8e130325?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | Onbiom checks websites and exports client proposals as PDFs (card required, auto-renews monthly, cancel in your account before renewal) | **First month US$0 for 20 new customers, then US$19/mo + tax** with code `STUDIO100` | 30&nbsp;Dec&nbsp;to&nbsp;12&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://gist.github.com/vlobachev/ab42e27b9510da0b558e997b8e130325?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
 | [Startup Buffer](https://startupbuffer.com/promote?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) | Startup directory with 30,000+ listings, where a homepage feature puts your product in front of people browsing new startups | **50% off homepage features, $49 to $24.50** | 26&nbsp;Dec&nbsp;to&nbsp;4&nbsp;Jan | [Get&nbsp;the&nbsp;deal](https://startupbuffer.com/promote?utm_source=dev.express&utm_medium=github&utm_campaign=new-year-2027) |
 
 ### Productivity
