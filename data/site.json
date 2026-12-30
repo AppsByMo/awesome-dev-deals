@@ -959,6 +959,20 @@
    "logo": "https://standardnotes.com/apple-touch-icon.png"
   },
   {
+   "id": "startup-buffer",
+   "name": "Startup Buffer",
+   "url": "https://startupbuffer.com/promote",
+   "section": "new-year",
+   "category": "marketing",
+   "discount": "50% off homepage features, $49 to $24.50",
+   "code": "",
+   "starts": "2026-12-26",
+   "ends": "2027-01-04",
+   "description": "Startup directory with 30,000+ listings, where a homepage feature puts your product in front of people browsing new startups",
+   "added": "2026-12-30",
+   "logo": "https://startupbuffer.com/favicon.png?v1"
+  },
+  {
    "id": "synthesia",
    "name": "Synthesia",
    "url": "https://www.synthesia.io/pricing",
